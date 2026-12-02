@@ -1,7 +1,7 @@
 {
   "http://74.91.26.218:82/live/cctv1hd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -12,20 +12,20 @@
     "last_checked": "2026-11-28"
   },
   "http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -36,8 +36,8 @@
     "last_checked": "2026-11-28"
   },
   "http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -48,20 +48,20 @@
     "last_checked": "2026-11-28"
   },
   "http://107.150.60.122/live/cctv5hd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.40.39.246:352/newlive/live/hls/5/live.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://110.72.84.64:808/hls/14/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -69,11 +69,11 @@
   },
   "http://110.72.84.44:808/hls/14/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://104.152.209.49:8181/720p/cctv6.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -84,8 +84,8 @@
     "last_checked": "2026-11-28"
   },
   "http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -96,20 +96,20 @@
     "last_checked": "2026-11-28"
   },
   "http://173.208.212.130:8181/1080p/cctv8.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://192.151.150.154/live/cctv8k.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=8c969cb3de4d6a9ac2a36b06758a555d": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -120,8 +120,8 @@
     "last_checked": "2026-11-28"
   },
   "http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.58:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -132,20 +132,20 @@
     "last_checked": "2026-11-28"
   },
   "http://74.91.26.218:82/live/cctv11hd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -157,7 +157,7 @@
   },
   "http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -165,23 +165,23 @@
   },
   "https://event.pull.hebtv.com/jishi/cp1.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://74.91.26.218:82/live/cctv14hd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -189,23 +189,23 @@
   },
   "http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.129.255.66:8480/hls/17/index.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://219.147.245.238:25480/newlive/live/hls/17/live.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.129.255.66:8480/hls/18/index.m3u8": {
     "passes": 0,
@@ -216,8 +216,8 @@
     "last_checked": "2026-11-28"
   },
   "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -228,20 +228,20 @@
     "last_checked": "2026-11-28"
   },
   "http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.194.79:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -252,20 +252,20 @@
     "last_checked": "2026-11-28"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://198.204.228.26/live/nmgws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -276,44 +276,44 @@
     "last_checked": "2026-11-28"
   },
   "http://101.66.199.175:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://222.89.19.13:808/hls/51/index.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/nxws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.199.74:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://101.66.199.175:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://101.66.195.58:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.194.79:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -324,20 +324,20 @@
     "last_checked": "2026-11-28"
   },
   "http://101.66.199.175:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://204.12.221.218:8181/3m1080p/sxws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -349,7 +349,7 @@
   },
   "http://101.66.199.175:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -360,32 +360,32 @@
     "last_checked": "2026-11-29"
   },
   "http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.58:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.199.175:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://198.204.228.26/live/jxwshd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -396,8 +396,8 @@
     "last_checked": "2026-11-28"
   },
   "http://101.66.198.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -408,20 +408,20 @@
     "last_checked": "2026-11-28"
   },
   "https://livelyws1.chinamcache.com/lyws/newlive_zb03.m3u8?auth_key=1767148001-0-0-0650c6542c331540df214a79a09a2356": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.89.19.13:808/hls/57/index.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://110.72.84.64:808/hls/1/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.24:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.58:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -433,43 +433,43 @@
   },
   "http://101.66.199.175:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://204.12.221.218:8181/3m1080p/hnws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.gstv.com.cn/live/oxfhvoy.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://107.150.60.122/live/xzws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -480,8 +480,8 @@
     "last_checked": "2026-11-29"
   },
   "http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -492,20 +492,20 @@
     "last_checked": "2026-11-28"
   },
   "http://101.66.195.58:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.199.175:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://101.66.194.79:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://61.138.99.166:10080/hls/96/index.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -516,40 +516,40 @@
     "last_checked": "2026-11-30"
   },
   "http://jsylivealone302.iqilu.com/live/caoxian_tv01/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://cm-wshls.homecdn.com/live/2aa50.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.58:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -560,16 +560,16 @@
     "last_checked": "2026-11-28"
   },
   "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://123.160.235.204:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://110.72.84.64:808/hls/1009/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
@@ -628,16 +628,16 @@
     "last_checked": "2026-11-28"
   },
   "http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/btws.m3u8": {
     "passes": 1,
@@ -645,107 +645,107 @@
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws": {
     "passes": 1,
-    "last_checked": "2026-11-28"
+    "last_checked": "2026-12-02"
   },
   "https://srs.iyb983.cn:443/video/CYS/index.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://stream2.jlntv.cn/jlyb/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-30"
   },
   "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-28"
   },
   "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://0472.org/hls/cgtnx.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://0472.org/hls/cgtna.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/cetv1hd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/cetv3.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws": {
     "passes": 1,
@@ -753,23 +753,23 @@
   },
   "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/nfws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-28"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8": {
     "passes": 0,
@@ -777,23 +777,23 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.guzhenm.com:7001/hls/hd-live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com:8880/gztv.php?id=xinwen": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=": {
     "passes": 1,
@@ -801,15 +801,15 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8": {
     "passes": 0,
@@ -817,7 +817,7 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd": {
     "passes": 0,
@@ -825,155 +825,155 @@
   },
   "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed": {
     "passes": 1,
     "last_checked": "2026-11-30"
   },
   "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/hn/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://139.203.180.9:90/live/zhxw.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/gxxw.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/gxxw.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/5043/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/hctv/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/4974/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://zbbf2.ahbztv.com/live/416.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.179.155.21:1935/ch1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream2.jlntv.cn/jilin1/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream2.jlntv.cn/sytv/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream2.jlntv.cn/naxw/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.jinnews.com.cn/xwzh/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live1.gatv.com.cn:85/live/XWZH.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.schstv.com:90/live/xwzh.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com/PLTV/iptv.php?id=gdty": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc": {
     "passes": 1,
@@ -981,95 +981,95 @@
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.90:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000224.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/dyjc.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.86:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://110.72.84.64:808/hls/61/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://hls.nntv.cn/nnlive/YSYL_244.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://www.guzhenm.com:7004/hls/hd-live.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-30"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-28"
   },
   "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://r.jdshipin.com/snhya": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com/TVOD/iptv.php?id=gdzj": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed": {
     "passes": 1,
@@ -1077,7 +1077,7 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed": {
     "passes": 0,
@@ -1088,124 +1088,124 @@
     "last_checked": "2026-11-28"
   },
   "http://l.cztvcloud.com:80/channels/lantian/SXjinyun1/720p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://139.203.180.9:90/live/jcxc.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://175.155.106.72:89/live1/live1.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.64.181.25:40023/rongchang01.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/1650/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/fengningzonghe/1500k/tzwj_video.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.jinnews.com.cn/ggpd/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/1099/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/sytv2/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/ljtv/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream4.jlntv.cn/mhk/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream3.jlntv.cn:80/aac_mhkgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream10.jlntv.cn/yongji/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/dl/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream.hrbtv.net/shpd/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://zbbf2.ahbztv.com/live/418.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://107.150.60.122/live/xmws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/xmws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://kkk.888.3116598.xyz/api.php?n=tttt&id=w6Yl9t&tk=FgM0vQMejxvG": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.zohi.tv/audio/s10001-FM901/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj": {
     "passes": 1,
@@ -1213,87 +1213,87 @@
   },
   "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://hwapi.yntv.net/62hdvf/rjwt14.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://play.kankanlive.com/live/1720583434627241.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/ssws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/ssws.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://204.12.221.218:8181/3m1080p/ssws.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.64.174.171:40123/ch1.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.93:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://204.12.221.218:8181/3m1080p/sjdl.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000177.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.98:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs": {
     "passes": 1,
@@ -1301,95 +1301,95 @@
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.80:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://epg.pw/stream/25677ac2e8c1f7c3dd6359c43eb5f0f54efb3f5c11f9dda18d01b3e0308ed017.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://204.12.221.218:8181/3m1080p/ystq.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.95:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.94:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000176.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/女性时尚/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.97:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000164.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.89:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/风云剧场/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.96:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000225.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/风云足球/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.87:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/风云音乐/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.220.198:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.73:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225652/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://39.134.67.108/PLTV/88888888/224/3221225563/1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://61.138.99.166:10080/hls/18/index.m3u8": {
     "passes": 0,
@@ -1397,67 +1397,67 @@
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://kkk.888.3116598.xyz/api.php?n=tttt&id=VcK9LD&tk=FgM0vQMejxvG": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/cetv3.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.11.239.36:808/hls/79/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://39.134.67.108/PLTV/88888888/224/3221225750/1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://0472.org/hls/cgtn.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://0472.org/hls/cgtnd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://173.208.212.130:8181/720p/sjdl.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/wsjk.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/fxzl.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/ystq.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://173.208.212.130:8181/720p/ysjp.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/nxss.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/hjjc.m3u8": {
     "passes": 1,
@@ -1465,251 +1465,251 @@
   },
   "http://hw-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://173.208.212.130:8181/720p/dszn.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://204.12.221.218:8181/3m1080p/lgs.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/fyzq.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/gefwq.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv7": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://volcanopull.aniu.tv/live/aniu2/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/shylhd.m3u8?auth=testpub": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://5730.liveplay.myqcloud.com/live/jcmcTV.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/shsshd.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://r.jdshipin.com/nWaZO": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://xhyx.gz.cn:1698/hls/93/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://xhyx.gz.cn:1698/hls/59/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://xhyx.gz.cn:1698/hls/61/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://iswtv.swrtv.com/live/xwzhpd.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.11.239.36:808/hls/157/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://183.11.239.36:808/hls/141/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.xmcdn.com/live/1845/64.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-28"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://124.90.45.52:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?fbl=": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ali-xwl.cztv.com/live/wenzhouds.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&fbl=": {
     "passes": 1,
@@ -1717,271 +1717,271 @@
   },
   "https://ali-xwl.cztv.com/live/shaoxingds.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ali-xwl.cztv.com/live/zhoushands.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ali-xwl.cztv.com/live/quzhouds.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ali-xwl.cztv.com/live/jinhuads.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ysp.lml1971.ccwu.cc/zj_qianjiangdushi/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://110.40.170.5:8890/diai/live_iptv.php?id=64&token=sfjfd78tfk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream3.huaihai.tv/xz4t/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream3.huaihai.tv/xz2t/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.xysrmt.cn/xwzh/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.xysrmt.cn/shpd/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.wjyanghu.com/live/CH2.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://20240504.shunyue1809.com:6321/udp/239.49.8.120:8000": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live1.habctv.com/ggpdsl/sd/live.m3u8?zjiangsd#http://live1.habctv.com/ggpdsl/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live1.habctv.com/ysylsl/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live1.habctv.com/zhpdsl/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/qilu.php?id=wfbhxw": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live-auth.51kandianshi.com/szgd/csztv4.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/hngj.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/hnyl.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/hnjy.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com:8880/iptv.php": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com:8880/iptv.php?id=hndsj": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://183.11.239.36:808/hls/171/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/4877.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-28"
+    "last_checked": "2026-12-02"
   },
   "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/1794199.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/267.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.ahsz.tv/video/s10001-ggpd/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ahlive.ahwanyun.cn/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://220.180.124.18:888/live/ch2.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/21303/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://hslive.hsnewsnet.com/lsdream/hve9Wjs/1000/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1020_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1022_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1024_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1023_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/60180.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1018_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.57.40.22:9901/tsfile/live/1021_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/qilu.php?id=wfxwzh": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/qilu.php?id=wfqzzh": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://tvfile.lzgbdst.com/nmip-media/channellive/channel106876/playlist.m3u8?zsicd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://lmt.dazhutv.cn/live1/live1.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://applive.iebrmt.cn/live/ls1.m3u8?txSecret=c9d94de7720d19569051c533a7ec43a9&txTime=8375D652": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "https://lmt.kjzx.net:98/live1/live1.m3u8": {
     "passes": 0,
@@ -1989,43 +1989,43 @@
   },
   "http://scdytv.cn:1935/live/m_ggpd_livevideo/playlist.m3u8?zsicd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://scdytv.cn:1935/live/m_xwpd_livevideo/playlist.m3u8?zsicd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.pzhkai.com/xwzhtl/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.dameijunlian.cn:80/live1/live1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://livepull.myntv.cn:80/rtmp/mykj.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://p8.vzan.com/slowlive/188010566442385577/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://lmt.scqstv.com:80/live1/live1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://61.184.94.75:83/hls/stream0.m3u8": {
     "passes": 0,
@@ -2033,7 +2033,7 @@
   },
   "https://ls.qingting.fm/live/20198/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/hbls.m3u8": {
     "passes": 0,
@@ -2049,67 +2049,67 @@
   },
   "http://221.232.196.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/hbjs.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://107.150.60.122/live/hbzh.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-28"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://video.yscxy.cn:8888/mctv1.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/4885.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-28"
+    "last_checked": "2026-12-02"
   },
   "https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fujianwenti?streamid=5b085b708bf8a4e62daa5ed392f810ce&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fujianxinwen?streamid=3c0a220a2e444b45de5dbc40f99aa11b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://live.264788.xyz/channel/fujiandianshiju?streamid=a179dae6ca1718f987dd24134561ac27&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://8.138.7.223/tv/fjtv1.php?id=fjzh": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.46.85.60:8009/hls/18/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/1222.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.46.105.20:8009/hls/18/index.m3u8": {
     "passes": 0,
@@ -2121,163 +2121,163 @@
   },
   "http://112.99.195.122:65000/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.99.195.122:65000/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.99.195.122:65000/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.99.195.122:65000/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/df/playlist.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-28"
   },
   "http://stream5.jlntv.cn/sl/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream1.jlntv.cn/yspd/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/jlsh.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/jlds.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/ljtv/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://srs.iyb983.cn/video/ybtv1/index.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://srs.iyb983.cn/video/ybtv2/index.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/lh/sd/live.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream3.jlntv.cn:80/aac_psgb/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/jytv/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁公共/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnbf": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnys": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁生活/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/辽宁经济/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://event.pull.hebtv.com/live/live101.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/hebei.php?id=hbgg": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/hebei.php?id=sekj": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/hebei.php?id=hbys": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://1.94.31.214/php/hebei.php?id=jjsh": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ls.qingting.fm/live/2810.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8?zhebd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://jmp2.uk/plu-6391cef9edb23c0008598cee.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.220.158:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.220.179:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://www.lizhinas.top:1009/rtp/239.252.220.180:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.89.19.13:808/hls/18/index.m3u8": {
     "passes": 0,
@@ -2288,76 +2288,76 @@
     "last_checked": "2026-11-30"
   },
   "https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://play-a2.quklive.com/live/1761874123034214.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://play-a2.quklive.com/live/1758525653004384.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://175.178.86.156:8001/hls/EjS3mAHmjLkHp_QRbjPFmrHrjM3zm2rsa/playlist.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/jxtv5.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/jxtv6.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/jxtv7.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/jxtv3.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/jxtv2.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://play-a2.quklive.com/live/1744269699236128.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://play-a2.quklive.com/live/1760408109205119.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.daningtv.com/aac_dngb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://113.26.251.182:8009/hls/21/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://113.26.251.182:8009/hls/23/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://113.26.251.182:8009/hls/22/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd": {
     "passes": 0,
@@ -2368,216 +2368,216 @@
     "last_checked": "2026-11-29"
   },
   "https://live.gstv.com.cn/live/456r6be.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://liveout.btzx.com.cn/ybtkau/078syl.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://218.84.12.186:8001/hls/main/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://123.207.224.130:123/guizhou/renhuai.php": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://ls.qingting.fm/live/5022203/64k.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://zb-live.ynurl.com/guangnan/31407c0a-ec07-4b5f-8a89-c26fbcc1fcf9.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "https://zb-live.ynurl.com/jiangchuan/ad8dc86f-f35a-4203-85f0-dfd0eef52d18.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://lives.myun.tv/live/lnp683z5.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.xmcdn.com/live/305/64.m3u8?aac": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://lives.myun.tv/live/ljkp2890.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://lives.myun.tv/live/lgo97185.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://hainan.lbds.us.ci/?id=1": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://183.64.215.48:1002/1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqqm": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv2": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/tjtv1.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/tjtv4.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://8.138.7.223/tv/1905.php?id=LIVE8J4LTCXPI7QJ5": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://cdn9.163189.xyz/smt1.1.php?id=Aodhd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://litv.zapi.us.kg/?id=4gtv-4gtv076": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://rihou.cc:555/tv/[Pd]CH5综合": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://rihou.cc:555/tv/[Pd]CH8综合": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://rihou.cc:555/tv/[Pd]CHU综合": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://60.222.246.220:19433/hls1.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://61.58.60.230:9319/live/49.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://175.155.106.72:89/live1/live1.m3u8?zsicd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "https://live.zzyxxw.com:2443/live/xwzh.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com/TVOD/iptv.php?id=yzwx": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://61.221.215.25:8800/hls/55/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://45.192.97.170:8880/play/1329.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://rihou.cc:555/tv/[Pd]八度空间": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://61.138.99.166:10080/hls/35/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://61.138.99.166:10080/hls/33/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://61.138.99.166:10080/hls/34/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com/TVOD/iptv.php": {
     "passes": 0,
@@ -2585,67 +2585,67 @@
   },
   "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://cdn.deepcore.online/hlsme/ctv_hk_1080.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://cdn9.163189.xyz/smt3.1.1.php?id=Tvbclassic": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://hls.nntv.cn/nnlive/WLSH_24.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "https://hls.nntv.cn/nnlive/XWZH_24.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://stream.hrbtv.net/ylpd/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream.hrbtv.net/zxpd/sd/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://epg.pw/stream/257310e766410da552d36d6edd54d575489b6f2f6fc282f89d697d68b46b47fc.ctv": {
     "passes": 0,
@@ -2653,239 +2653,239 @@
   },
   "https://cdn3.indevs.in/stream/live/typd/": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://play.kankanlive.com/live/1656487214793905.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd": {
     "passes": 1,
     "last_checked": "2026-11-28"
   },
   "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd": {
     "passes": 1,
     "last_checked": "2026-11-30"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-29"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://free.cnlive.club/channel/49184630.m3u8?q=111.170.171.148": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://live.gdtv.ah.cn/live/newsTV.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://stream5.jlntv.cn/wq/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://play.kankanlive.com/live/1720583434627241.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://stream8.jlntv.cn/dhtv/playlist.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.0593tv.cn/live/d1znvar7tabf.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd\"": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://45.171.108.253:8888/ATV/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://sagrad.org:8181/3m1080p/snnl.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.76.248.139/live/bfgd/4200000122.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://113.98.11.46:3000/956904896": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://lcx-olt.8866.org:8181/tsfile/live/1071_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://rihou.cc:555/tv/[Bx]凤凰香港": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://kkk.888.3116598.xyz/api.php?n=tttt&id=vPfSAx&tk=FgM0vQMejxvG": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://kkk.888.3116598.xyz/api.php?n=tttt&id=rdOvlL&tk=FgM0vQMejxvG": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://110.185.237.164:8888/hls/30/index.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225660/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://kkk.888.3116598.xyz/api.php?n=tttt&id=slYPRK&tk=FgM0vQMejxvG": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://8.138.7.223/tv/xxqg1.php?id=hxws": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://anren.live/HK/BSJDUFpB.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://204.12.221.218:8181/3m1080p/ysjp.m3u8": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/fxzl.m3u8": {
     "passes": 1,
     "last_checked": "2026-11-28"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/lgs.m3u8?auth=testpub": {
-    "passes": 3,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://php.jdshipin.com:8880/amlh.php": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://anren.live/HK/BiIOU11uLA.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://173.208.212.130:8181/720p/cctv1.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://173.208.234.146/live/cctv2.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -2893,19 +2893,19 @@
   },
   "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.40.39.246:352/newlive/live/hls/4/live.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://110.72.84.47:808/hls/14/index.m3u8": {
     "passes": 0,
@@ -2916,20 +2916,20 @@
     "last_checked": "2026-11-30"
   },
   "http://sagrad.org:8181/3m1080p/cctv6.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://110.72.84.44:808/hls/5/index.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://60.223.94.153:9003/hls/9/index.m3u8": {
     "passes": 0,
@@ -2956,12 +2956,12 @@
     "last_checked": "2026-11-29"
   },
   "http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://event.pull.hebtv.com/jishi/cp2.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.89.19.13:808/hls/15/index.m3u8": {
     "passes": 0,
@@ -2969,11 +2969,11 @@
   },
   "http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -2981,35 +2981,35 @@
   },
   "http://115.57.90.137:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.89.19.13:808/hls/53/index.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://124.90.45.52:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://121.19.134.48:808/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://204.12.221.218:8181/3m1080p/bjws.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3020,8 +3020,8 @@
     "last_checked": "2026-11-29"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3040,28 +3040,28 @@
     "last_checked": "2026-11-29"
   },
   "http://221.7.175.154:8445/tsfile/live/0113_2.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://stream2.jlntv.cn/sytv/sd/live.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://sagrad.org:8181/3m1080p/jxws.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=82380a016d3d21c2312b61c5938d47f7&wsTime=1795896201": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://124.90.45.52:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3073,15 +3073,15 @@
   },
   "http://60.223.94.153:9003/hls/32/index.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.58:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3096,8 +3096,8 @@
     "last_checked": "2026-11-29"
   },
   "http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -3108,8 +3108,8 @@
     "last_checked": "2026-11-29"
   },
   "http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://60.220.167.102:9003/hls/39/index.m3u8": {
     "passes": 0,
@@ -3125,7 +3125,7 @@
   },
   "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
@@ -3137,7 +3137,7 @@
   },
   "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
@@ -3145,7 +3145,7 @@
   },
   "http://59.39.89.130:60901/tsfile/live/0125_15.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://221.226.51.220:50081/newlive/live/hls/39/live.m3u8": {
     "passes": 0,
@@ -3156,8 +3156,8 @@
     "last_checked": "2026-11-30"
   },
   "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://60.223.94.153:9003/hls/31/index.m3u8": {
     "passes": 1,
@@ -3176,8 +3176,8 @@
     "last_checked": "2026-11-30"
   },
   "http://112.123.243.37:50085/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://srs.iyb983.cn/video/CYS/index.m3u8": {
     "passes": 1,
@@ -3188,12 +3188,12 @@
     "last_checked": "2026-11-29"
   },
   "http://192.151.150.154/live/nfws.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.spccmc.com:90/live/spxwzh.m3u8": {
     "passes": 1,
@@ -3205,15 +3205,15 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8": {
     "passes": 1,
@@ -3225,7 +3225,7 @@
   },
   "http://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/gxxw.m3u8": {
     "passes": 1,
@@ -3240,12 +3240,12 @@
     "last_checked": "2026-11-29"
   },
   "http://stream2.jlntv.cn/tonghua1/sd/live.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://live.zohi.tv/audio/s10001-FM944/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8": {
     "passes": 1,
@@ -3269,11 +3269,11 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?": {
     "passes": 1,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed": {
     "passes": 1,
@@ -3281,23 +3281,23 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd": {
     "passes": 1,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://222.169.85.8:9901/tsfile/live/1000_1.m3u8": {
     "passes": 0,
@@ -3308,8 +3308,8 @@
     "last_checked": "2026-11-29"
   },
   "http://stream5.jlntv.cn/df/sd/live.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/xmws.m3u8": {
     "passes": 1,
@@ -3321,23 +3321,23 @@
   },
   "http://107.150.60.122/live/gxgj.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-02"
   },
   "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://183.64.174.171:40123/ch1.m3u8?zzhongqd": {
     "passes": 0,
     "last_checked": "2026-11-29"
   },
   "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://204.12.221.218:8181/3m1080p/gfjs.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/怀旧剧场/index.m3u8": {
     "passes": 0,
@@ -3345,7 +3345,7 @@
   },
   "http://www.lizhinas.top:1009/rtp/239.252.219.81:5140": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://dassby.qqff.top:99/live/第一剧场/index.m3u8": {
     "passes": 0,
@@ -3353,7 +3353,7 @@
   },
   "http://183.11.239.36:808/hls/78/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8zzhed": {
     "passes": 1,
@@ -3381,7 +3381,7 @@
   },
   "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e&amp;fbl=": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://114.254.36.150:8888/rtp/239.3.1.58:8156": {
     "passes": 1,
@@ -3389,11 +3389,11 @@
   },
   "https://play.scrstv.com.cn/DT/live.m3u8?auth_key=60001724663204-0-0-c1cc4ded9841ac34f63cdbd3aec647ef": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://183.222.248.153:81/hls/cfp2p8m3.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://192.151.150.154/live/hbls.m3u8": {
     "passes": 0,
@@ -3420,16 +3420,16 @@
     "last_checked": "2026-11-29"
   },
   "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://218.84.12.186:8002/hls/main/playlist.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-29"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://api.kkitv.itv888.vip:8080/streams/au9u4ktua3t/index.m3u8": {
     "passes": 0,
@@ -3452,40 +3452,40 @@
     "last_checked": "2026-11-29"
   },
   "http://play1-qk.nmtv.cn/live/1769652054950003.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd": {
     "passes": 1,
     "last_checked": "2026-11-30"
   },
   "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-29"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8": {
-    "passes": 2,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "https://smart.pendy.dpdns.org/Smart.php?id=phoenixtv_hd": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://60.223.94.153:9003/hls/4/index.m3u8": {
     "passes": 0,
@@ -3493,7 +3493,7 @@
   },
   "http://124.228.160.3:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3504,12 +3504,12 @@
     "last_checked": "2026-11-30"
   },
   "http://101.66.195.24:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3520,12 +3520,12 @@
     "last_checked": "2026-11-30"
   },
   "http://183.129.255.66:8480/hls/13/index.m3u8": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -3533,23 +3533,23 @@
   },
   "http://204.12.221.218:8181/3m1080p/ynws.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 0,
-    "last_checked": "2026-11-30"
+    "passes": 1,
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -3561,19 +3561,19 @@
   },
   "http://115.57.90.137:85/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://101.66.195.24:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://107.150.60.122/live/hbwshd.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 0,
@@ -3589,47 +3589,47 @@
   },
   "http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://115.57.90.137:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
     "last_checked": "2026-11-30"
   },
   "http://101.66.198.117:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358&amp;wsIPSercert=f56bd6194d219a5172dbed60eca6e9b0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://110.72.84.47:808/hls/1009/index.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0": {
-    "passes": 1,
-    "last_checked": "2026-11-30"
+    "passes": 0,
+    "last_checked": "2026-12-02"
   },
   "http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://198.204.228.26/live/ssws.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://124.228.160.3:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0": {
     "passes": 0,
@@ -3645,19 +3645,19 @@
   },
   "http://222.169.85.8:9901/tsfile/live/0018_1.m3u8": {
     "passes": 0,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://59.175.226.142:280/gb28181/xwzh.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01": {
     "passes": 1,
@@ -3673,15 +3673,15 @@
   },
   "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://live.zohi.tv/audio/s10001-FM876/index.m3u8": {
     "passes": 0,
@@ -3693,7 +3693,7 @@
   },
   "https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://play.jinnantv.top/live/JNTV1.m3u8": {
     "passes": 0,
@@ -3705,7 +3705,7 @@
   },
   "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=": {
     "passes": 1,
@@ -3733,7 +3733,7 @@
   },
   "https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8": {
     "passes": 1,
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-02"
   },
   "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed": {
     "passes": 0,
@@ -3750,5 +3750,177 @@
   "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8": {
     "passes": 0,
     "last_checked": "2026-11-30"
+  },
+  "http://101.66.194.188:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://222.223.41.27:8888/hls/4/index.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://183.129.255.66:8480/hls/7/index.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.199.139:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.188:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.198.250:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.217:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://59.39.89.130:60901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://107.150.60.122/live/jlwshd.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.217:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://110.72.84.47:808/hls/1/index.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.217:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://61.138.99.166:10080/hls/87/index.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://198.204.228.26/live/qhws.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.217:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://175.8.214.163:9002/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://192.151.150.154/live/gdgg.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ysjp": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://107.150.60.122/live/lgs.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://107.150.60.122/live/hljwshd.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://204.12.221.218:8181/3m1080p/szwshd.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://101.66.194.217:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://107.150.60.122/live/ysjp.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0": {
+    "passes": 0,
+    "last_checked": "2026-12-02"
+  },
+  "http://stream.jinjiang.tv/1/sd/live.m3u8?zfud": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
+  },
+  "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549": {
+    "passes": 1,
+    "last_checked": "2026-12-02"
   }
 }
