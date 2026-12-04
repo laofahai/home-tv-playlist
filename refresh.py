@@ -119,11 +119,11 @@ def parse_feed(content: str, origin: str) -> list[Candidate]:
 
 
 def advance_candidate_streak(url: str, passed: bool, states: dict, today=None) -> bool:
-    current = states.setdefault(url, {"passes": 0})
+    current = states.setdefault(url, {"passes": 0, "failures": 0})
     today = today or datetime.now(timezone.utc).date()
     last_checked = current.get("last_checked")
     today_text = today.isoformat()
-    if passed and last_checked == today_text:
+    if last_checked == today_text:
         return current.get("passes", 0) >= 2
     if last_checked:
         try:
@@ -132,7 +132,9 @@ def advance_candidate_streak(url: str, passed: bool, states: dict, today=None) -
             previous_date = today
         if (today - previous_date).days > 1:
             current["passes"] = 0
+            current["failures"] = 0
     current["passes"] = current.get("passes", 0) + 1 if passed else 0
+    current["failures"] = 0 if passed else current.get("failures", 0) + 1
     current["last_checked"] = today_text
     return current["passes"] >= 2
 
@@ -270,6 +272,8 @@ def refresh() -> int:
         active_by_channel.setdefault(candidate.channel, []).append(candidate)
 
     updated = []
+    retained_after_failure = 0
+    removed_after_failures = 0
     for channel, checked in checked_by_channel.items():
         known_channel = channel in established_channels
         eligible = []
@@ -282,7 +286,14 @@ def refresh() -> int:
         if eligible:
             updated.extend(eligible[:MAX_SOURCES_PER_CHANNEL])
         else:
-            updated.extend(active_by_channel.get(channel, []))
+            for candidate in active_by_channel.get(channel, []):
+                failures = states.get(candidate.url, {}).get("failures", 0)
+                if failures >= 2:
+                    removed_after_failures += 1
+                    continue
+                if failures == 1:
+                    retained_after_failure += 1
+                updated.append(candidate)
 
     for channel, candidates in active_by_channel.items():
         if channel not in checked_by_channel:
@@ -301,7 +312,9 @@ def refresh() -> int:
         f"检查时间：{date}",
         f"频道：{channel_count}",
         f"备用线路：{backup_count}",
-        "每条线路均通过本轮音视频检查。同名线路由 VsTV 合并，播放失败时可切换其他线路。",
+        f"连续两次日检失败后移除线路：{removed_after_failures}",
+        f"本轮失败一次、暂留观察的线路：{retained_after_failure}",
+        "同名线路由 VsTV 合并，播放失败时可切换其他线路。",
         "新频道需连续两天检查通过才加入。已有频道的备用线路单次通过即可加入。",
         "GitHub 云端检查结果不等同于家庭宽带实播结果。",
     ]
