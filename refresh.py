@@ -283,17 +283,19 @@ def refresh() -> int:
             passes = states.get(candidate.url, {}).get("passes", 0)
             if known_channel or passes >= 2:
                 eligible.append(candidate)
-        if eligible:
-            updated.extend(eligible[:MAX_SOURCES_PER_CHANNEL])
-        else:
-            for candidate in active_by_channel.get(channel, []):
-                failures = states.get(candidate.url, {}).get("failures", 0)
-                if failures >= 2:
-                    removed_after_failures += 1
-                    continue
-                if failures == 1:
-                    retained_after_failure += 1
-                updated.append(candidate)
+        eligible_urls = {candidate.url for candidate in eligible}
+        retained = []
+        for candidate in active_by_channel.get(channel, []):
+            if candidate.url in eligible_urls:
+                continue
+            failures = states.get(candidate.url, {}).get("failures", 0)
+            if failures >= 2:
+                removed_after_failures += 1
+                continue
+            if failures == 1:
+                retained_after_failure += 1
+            retained.append(candidate)
+        updated.extend([*eligible, *retained][:MAX_SOURCES_PER_CHANNEL])
 
     for channel, candidates in active_by_channel.items():
         if channel not in checked_by_channel:
